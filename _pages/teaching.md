@@ -31,7 +31,7 @@ nav_order: 5
 - Tutorials / Seminar, 2017  
 
 ###### International Financial Architecture (MSc)
-- Tutorials / Seminar, 2017 - 2019
+- Tutorials / Seminar, 2017&ndash;2019
 
 ###### Supervision of BSc and MSc theses 
 - 2017 - 2020
