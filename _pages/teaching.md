@@ -9,7 +9,7 @@ nav_order: 5
 
 ##### School of Economics and Business, University of Ljubljana
 ###### Advanced Macroeconomics (MSc)
-- Seminars, 2025--2026
+- Seminars, 2025 -- 2026
 
 ###### Asset Pricing Theory (MSc)
 - Guest Lectures, 2024
